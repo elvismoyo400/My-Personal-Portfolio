@@ -136,7 +136,7 @@ export default function Home() {
               </a>
               <a
                 className="button button-secondary"
-                href="/Elvis_Moyo.pdf"
+                href="/Elvis_Moyo_Junior_Software_Developer_CV (1).pdf"
                 download
               >
                 Download CV

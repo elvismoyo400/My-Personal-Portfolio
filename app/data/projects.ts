@@ -29,9 +29,9 @@ export const projects: Project[] = [
     ],
     result:
       "Established a structured foundation for an e-commerce platform focused on cellphone parts in Zimbabwe.",
-    liveDemo: "[ADD: live URL]",
-    github: "[ADD: GitHub URL]",
-    previewImage: "[ADD: screenshot]",
+    liveDemo: "[not yet deployed]",
+    github: "https://github.com/elvismoyo400/e-commerce-website.git",
+    previewImage: "/mobilepartspro.png",
   },
   {
     number: "02",
